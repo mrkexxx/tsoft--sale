@@ -1,0 +1,5 @@
+{
+  "name": "T-Soft - Quản lý Đơn hàng Đại lý",
+  "description": "Một ứng dụng nội bộ để nhập và theo dõi các đơn hàng phần mềm Veo3 do đại lý bán ra, giúp kiểm soát doanh thu và công nợ.",
+  "requestFramePermissions": []
+}
